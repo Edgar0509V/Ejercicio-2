@@ -22,7 +22,7 @@ En esta actividad se pide utilizar "article" en la cual se acomode ciertos eleme
 
 ## 🔗 Enlace al proyecto
 Repositorio en GitHub: [https://github.com/Edgar0509V/Ejercicio-2.git]  
-Deploy: [LINK](http://yomidev.github.io/newsletter/)
+Deploy: [https://edgar0509v.github.io/Ejercicio-2/]
 ---
 
 ## 📝 Reflexión
